@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0304-range-sum-query-2d-immutable](https://github.com/VictorHSLito/LeetCodeExercises/tree/master/0304-range-sum-query-2d-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/VictorHSLito/LeetCodeExercises/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/VictorHSLito/LeetCodeExercises/tree/master/0560-subarray-sum-equals-k) |
+| [0682-baseball-game](https://github.com/VictorHSLito/LeetCodeExercises/tree/master/0682-baseball-game) |
 | [0816-design-hashset](https://github.com/VictorHSLito/LeetCodeExercises/tree/master/0816-design-hashset) |
 | [0817-design-hashmap](https://github.com/VictorHSLito/LeetCodeExercises/tree/master/0817-design-hashmap) |
 | [0948-sort-an-array](https://github.com/VictorHSLito/LeetCodeExercises/tree/master/0948-sort-an-array) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/VictorHSLito/LeetCodeExercises/tree/master/0682-baseball-game) |
 | [2058-concatenation-of-array](https://github.com/VictorHSLito/LeetCodeExercises/tree/master/2058-concatenation-of-array) |
 ## Heap (Priority Queue)
 |  |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/VictorHSLito/LeetCodeExercises/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/VictorHSLito/LeetCodeExercises/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/VictorHSLito/LeetCodeExercises/tree/master/0145-binary-tree-postorder-traversal) |
+| [0682-baseball-game](https://github.com/VictorHSLito/LeetCodeExercises/tree/master/0682-baseball-game) |
 ## Tree
 |  |
 | ------- |
